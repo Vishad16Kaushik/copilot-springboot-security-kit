@@ -1,5 +1,3 @@
-git config --global user.name "Your Name"
-git config --global user.email "your@email.com"# Secure Java Spring Boot Development - Prompts & Instructions
 # Secure Java Spring Boot Development - Prompts & Instructions
 
 Welcome! This repository helps developers build **secure, enterprise-grade Java Spring Boot applications** using AI-powered tools like **GitHub Copilot** and **Large Language Models (LLMs)**.
