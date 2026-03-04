@@ -68,8 +68,6 @@ By using this repository, you acknowledge that:
 
 ---
 
----
-
 ## 🎯 What's Inside
 
 This repository contains:
@@ -115,7 +113,7 @@ Each prompt has **placeholders** like `[ENTITY_NAME]`, `[DATABASE_TYPE]`, `[ROLE
 6. Review and adjust as needed
 
 **Example:**
-// Create a secure REST controller to handle User using Spring Boot,
+// Create a secure REST controller to handle users using Spring Boot,
 // implementing OAuth2 authentication with role-based access control for ADMIN and USER roles.
 // Connect using PostgreSQL repository with parameterized queries.
 
@@ -129,7 +127,7 @@ Each prompt has **placeholders** like `[ENTITY_NAME]`, `[DATABASE_TYPE]`, `[ROLE
 2. Copy the prompt from **Prompts.md**
 3. Customize placeholders for your use case
 4. Paste into Copilot Chat
-5. Review the generated code before adding to your project
+5. Review the generated code before adding it to your project
 
 ---
 
